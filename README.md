@@ -1,2 +1,3 @@
-# robot-cts-name-special-Docs_v2.0-QA.Team
-Robot CTS GitHub connector fixtures
+# robot-cts-name-filter fixture
+
+Fixture of github/03.filters_repository_names.
